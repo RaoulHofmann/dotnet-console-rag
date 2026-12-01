@@ -1,0 +1,82 @@
+[
+  {
+    "Question": "What is the standard maximum number of weekly hours for a full-time employee?",
+    "Sources": [
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md"
+    ],
+    "Answer": "The standard maximum number of weekly hours for a full-time employee is 38 hours per week. This is stated in the context under the heading \u00222.1 Maximum Weekly Hours\u0022 where it says, \u0022The standard maximum is 38 hours per week for full-time employees.\u0022.\u0022",
+    "Score": 1
+  },
+  {
+    "Question": "Can my boss make me work 45 hours a week?",
+    "Sources": [
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md"
+    ],
+    "Answer": "Based on the provided context, an employer may request or require additional hours only if those hours are reasonable. Factors that determine reasonableness include the employee\u0027s health and safety, personal circumstances, the needs of the workplace, and whether the employee is paid for the extra hours. The standard maximum weekly hours for full-time employees is 38 hours. Therefore, if you are a full-time employee, your boss cannot make you work 45 hours a week as it exceeds the standard maximum of 38 hours per week..",
+    "Score": 1
+  },
+  {
+    "Question": "How many minimum entitlements are in the NES?",
+    "Sources": [
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md"
+    ],
+    "Answer": "There are 11 minimum entitlements in the National Employment Standards (NES).).",
+    "Score": 1
+  },
+  {
+    "Question": "How long must an employee have worked before asking for flexible working arrangements?",
+    "Sources": [
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md"
+    ],
+    "Answer": "[2] (source: fair_work_knowledge_base.md)\n### 2.2 Flexible Working Arrangements\n\nAn employee may request a change to working arrangements, such as hours, location, or pattern of work, if the employee\nhas completed at least 12 months of service with the employer.\n\nAnswer: An employee must have completed at least 12 months of service with the employer before asking for flexible working arrangements..",
+    "Score": 1
+  },
+  {
+    "Question": "I am 56 and want to work from home. Can I ask my employer?",
+    "Sources": [
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md"
+    ],
+    "Answer": "[2] (source: fair_work_knowledge_base.md)\n### 2.2 Flexible Working Arrangements\n\nAn employee may request a change to working arrangements, such as hours, location, or pattern of work, if the employee\nhas completed at least 12 months of service with the employer. Casual employees may also request flexibility if they\nhave been employed on a regular and systematic basis for at least 12 months and have a reasonable expectation of ongoing\nemployment.\n\nAnswer: Yes, as an employee who has completed at least 12 months of service, you can ask your employer to work from home..",
+    "Score": 1
+  },
+  {
+    "Question": "How long does an employer have to reply to a flexible working request?",
+    "Sources": [
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md"
+    ],
+    "Answer": "An employer must respond in writing within 21 days to a flexible working request..",
+    "Score": 1
+  },
+  {
+    "Question": "When can a casual employee ask to become permanent?",
+    "Sources": [
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md"
+    ],
+    "Answer": "A casual employee can ask to become permanent after they have been employed for at least 12 months (12 months for a small business employer). [2, 3]]",
+    "Score": 1
+  },
+  {
+    "Question": "How much unpaid parental leave can an employee take?",
+    "Sources": [
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md",
+      "fair_work_knowledge_base.md"
+    ],
+    "Answer": "An eligible employee may take up to 12 months of unpaid parental leave when a child is born or adopted. Additionally, the employee may request an additional 12 months of unpaid leave. Therefore, an employee can take up to 24 months of unpaid parental leave. [1]]",
+    "Score": 1
+  }
+]

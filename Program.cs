@@ -1,5 +1,6 @@
 ﻿using CommunityToolkit.VectorData.SqliteVec;
 using LocalFileRAG;
+using LocalFileRAG.Services;
 using Microsoft.Extensions.AI;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
@@ -49,7 +50,15 @@ var mode = args.FirstOrDefault(a => a is "ingest" or "eval" or "review") ?? "cha
 switch (mode)
 {
     case "ingest":
-        await services.GetRequiredService<IIngestService>().IngestFileAsync(args.FirstOrDefault(a => a is not ("ingest" or "debug")) ?? ".");
+        await services.GetRequiredService<IIngestService>().IngestFileAsync(args.FirstOrDefault(a => a is not ("ingest" or "debug")) ?? "./files");
+        break;
+    
+    case "eval":
+        await services.GetRequiredService<IEvalService>().EvalRetrievalAsync();
+        break;
+    
+    case "review":
+        await services.GetRequiredService<IEvalService>().ReviewAsync();
         break;
 
     default:

@@ -4,7 +4,7 @@ using Microsoft.Extensions.Options;
 using Microsoft.Extensions.VectorData;
 using SmartComponents.LocalEmbeddings;
 
-namespace LocalFileRAG;
+namespace LocalFileRAG.Services;
 
 public interface IRagService
 {

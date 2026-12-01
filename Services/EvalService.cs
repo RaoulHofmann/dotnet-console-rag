@@ -2,7 +2,7 @@
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
-namespace LocalFileRAG;
+namespace LocalFileRAG.Services;
 
 public sealed record EvalQuestion(string Question, string? ExpectedSource, string? ExpectedAnswer);
 public sealed record ReviewRow(string Question, string[] Sources, string Answer, int Score);
@@ -62,7 +62,6 @@ public class EvalService(IRagService rag, IOptions<RagSettings> settings, ILogge
 
         Directory.CreateDirectory(_settings.ResultsFolder);
         var path = Path.Combine(_settings.ResultsFolder, $"{DateTime.Now:yyyyMMdd-HHmmss}.json");
-        var previousPath = Directory.GetFiles(_settings.ResultsFolder, "*.json").OrderBy(f => f).LastOrDefault();
 
         var rows = new List<ReviewRow>();
 

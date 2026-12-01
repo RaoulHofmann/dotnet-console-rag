@@ -2,7 +2,7 @@
 
 public class RagSettings
 {
-    public string ModelPath { get; set; } = Path.Combine(Directory.GetCurrentDirectory(), "models", "phi3");
+    public string ModelPath { get; set; } = Path.Combine(Directory.GetCurrentDirectory(), "models", "phi3", "cpu_and_mobile", "cpu-int4-rtn-block-32-acc-level-4");
     public string QuestionsPath { get; set; } = "questions.json";
     public string DbPath { get; set; } = "Data Source=local_rag.db";
     public string CollectionName { get; set; } = "chunks";

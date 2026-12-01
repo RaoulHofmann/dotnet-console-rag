@@ -2,7 +2,7 @@
 using Microsoft.Extensions.VectorData;
 using SmartComponents.LocalEmbeddings;
 
-namespace LocalFileRAG;
+namespace LocalFileRAG.Services;
 
 public interface IIngestService
 {
@@ -11,7 +11,7 @@ public interface IIngestService
 
 public class IngestService(VectorStoreCollection<string, VecChunk> collection, LocalEmbedder embedder): IIngestService
 {
-    public async Task IngestFileAsync(string folderPath = ".")
+    public async Task IngestFileAsync(string folderPath = "./files")
     {
         var files = Directory.GetFiles(folderPath, "*", SearchOption.AllDirectories)
             .Where(f => f.EndsWith(".md", StringComparison.OrdinalIgnoreCase))
