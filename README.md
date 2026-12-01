@@ -48,6 +48,6 @@ Running the app using the `review` argument runs the questions one by one and as
 
 # AI Usage
 
-Claude was used to generate the **fair_work_knowledge_base.md** as it was easier to generate a larger document this way.
-Claude was used to generate the Questions.json for RAG eval and testing.
-As a google assistance for C# structure and how services work after changing from single file Program.cs.
+- Claude was used to generate the **fair_work_knowledge_base.md** as it was easier to generate a larger document this way.
+- Claude was used to generate the Questions.json for RAG eval and testing.
+- As a google assistance for C# structure and how services work after changing from single file Program.cs.
