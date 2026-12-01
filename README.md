@@ -40,6 +40,12 @@ response options.
 If the model cannot identify a valid match then the response is forced as such *Example:*
 `AI >  I do not have enough information in the provided documents to answer that. The documents do not specify the pay rate for working 20 hours in retail..`
 
+# Tests
+
+Running the app using the `eval` argument runs the questions in the questions.json and checks the ouput against the expected output.
+
+Running the app using the `review` argument runs the questions one by one and asks the user to verify the output using 1, 0, s or q. Adding a comment section would be useful as some of the outputs return too much and have the ability to add context to the reviews would make sense.
+
 # AI Usage
 
 Claude was used to generate the **fair_work_knowledge_base.md** as it was easier to generate a larger document this way.
